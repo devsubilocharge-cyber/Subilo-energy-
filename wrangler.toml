@@ -1,0 +1,20 @@
+name = "subilo-energy-site"
+main = "src/worker.js"
+compatibility_date = "2026-12-10"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "404-page"
+
+[vars]
+RESEND_FROM_ADDRESS = "no-reply@subiloenergy.com"
+CONTACT_TO_ADDRESS = "info@subiloenergy.com"
+
+[[routes]]
+pattern = "subiloenergy.com/*"
+custom_domain = true
+
+[[routes]]
+pattern = "www.subiloenergy.com/*"
+custom_domain = true
